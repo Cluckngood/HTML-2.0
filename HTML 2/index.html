@@ -1,0 +1,89 @@
+<link rel="stylesheet" href="style.css">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fernando Lopez | Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <div class="logo">FERNANDO<span>LOPEZ</span></div>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="photography.html">Photography</a></li>
+            <li><a href="design.html">Design</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <header class="slideshow-container">
+        <div class="mySlides fade">
+            <img src="Flower.jpg" alt="Photography Work 1">
+        </div>
+        <div class="mySlides fade">
+            <img src="design 4.jpg" alt="Design Work 1">
+        </div>
+        <div class="mySlides fade">
+            <img src="photo 3.jpg" alt="Photography Work 2">
+        </div>
+        <div class="mySlides fade">
+            <img src="design 3.jpg" alt="Design Work 2">
+        </div>
+        <div class="mySlides fade">
+            <img src="photo 5.jpg" alt="Creative Work 3">
+        </div>
+    </header>
+
+    <section class="section-padding">
+        <div class="feature-row">
+            <div class="feature-item">
+                <img src="christmas photo.jpg" alt="Photography Feature">
+                <h3>Photography</h3>
+                <p>Capturing the essence of the moment with a focus on natural lighting and cinematic composition. Every shot tells a unique story.</p>
+            </div>
+            <div class="feature-item">
+                <img src="design 8.jpg" alt="Design Feature">
+                <h3>Graphic Design</h3>
+                <p>Modern, minimalist design solutions that bridge the gap between functionality and aesthetic beauty for growing brands.</p>
+            </div>
+            <div class="feature-item">
+                <img src="photo 4.jpg" alt="Creative Feature">
+                <h3>Creative Direction</h3>
+                <p>Comprehensive visual strategy tailored to your brand's voice, ensuring a consistent and high-end presence across all platforms.</p>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        let slideIndex = 0;
+        showSlides();
+
+        function showSlides() {
+            let i;
+            let slides = document.getElementsByClassName("mySlides");
+            
+            // Hide all images initially
+            for (i = 0; i < slides.length; i++) {
+                slides[i].style.display = "none";  
+            }
+            
+            slideIndex++;
+            
+            // If we reach the end of the 5 images, reset to the first one
+            if (slideIndex > slides.length) {
+                slideIndex = 1;
+            }    
+            
+            // Make the current image visible
+            slides[slideIndex - 1].style.display = "block";  
+            
+            // Repeat the function every 3000 milliseconds (3 seconds)
+            setTimeout(showSlides, 3000); 
+        }
+    </script>
+
+</body>
+</html>
